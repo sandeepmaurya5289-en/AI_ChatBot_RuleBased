@@ -148,9 +148,6 @@ Through this project, I learned:
 ---
 
 ## 👨‍💻 Author
-
-**Pradeep Kumar**
-
 DecodeLabs Artificial Intelligence Internship
 
 Project 1 – Rule-Based AI Chatbot
